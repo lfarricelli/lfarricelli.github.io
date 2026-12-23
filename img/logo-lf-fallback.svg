@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title>Logo fallback Lorenzo Farricelli</title>
+  <rect x="7" y="7" width="82" height="82" rx="22" fill="#050705" stroke="#C7FF4A" stroke-width="4"/>
+  <path d="M29 27v41h21" fill="none" stroke="#F2F6EE" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M57 27h22M57 27v41M57 45h15" fill="none" stroke="#C7FF4A" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="73" cy="72" r="4" fill="#F2F6EE"/>
+</svg>
